@@ -54,16 +54,16 @@ Theatre taught me that the work happens in rehearsal, not on opening night. Waka
 <!--START_SECTION:waka-->
 
 ```txt
-From: 11 November 2026 - To: 11 December 2026
+From: 13 November 2026 - To: 13 December 2026
 
-Total Time: 39 hrs 23 mins
+Total Time: 37 hrs 31 mins
 
-Java             30 hrs 39 mins        ███████████████████▒░░░░░   77.56 %
-XML              6 hrs 21 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.08 %
-Markdown         1 hr 46 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 %
-Kotlin           24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.02 %
-GitIgnore file   12 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 %
-Other            8 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 %
+Java             30 hrs 32 mins        ████████████████████▒░░░░   81.42 %
+XML              6 hrs 21 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.94 %
+Kotlin           24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.07 %
+GitIgnore file   12 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 %
+Markdown         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
+JSON             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 ```
 
 <!--END_SECTION:waka-->
