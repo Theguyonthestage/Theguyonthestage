@@ -9,16 +9,16 @@
 </p>
 
 <p align="center">
-  <a href="https://wakatime.com/@c5073d47-3eae-491d-aad8-4b0ec95ad363.svg"><img src="https://wakatime.com/badge/user/c5073d47-3eae-491d-aad8-4b0ec95ad363.svg" alt="Total time coded since I started tracking with WakaTime" /></a>
+  <a href="https://wakatime.com/@c5073d47-3eae-491d-aad8-4b0ec95ad363"><img src="https://wakatime.com/badge/user/c5073d47-3eae-491d-aad8-4b0ec95ad363.svg" alt="Total time coded since I started tracking with WakaTime" /></a>
 </p>
 
 ## 🎭 The story in three acts
 
 <!-- These are drafts in your voice. Rewrite any line that doesn't sound like you. -->
 
-**Act I · The Stage.** Eight years as a professional theatrical actor. Performing night after night taught me discipline, timing, and working well in an ensemble where everyone depends on everyone else hitting their cue. At the end of those eight years I left the stage happy to have achieved some of my biggest dreams, such as playing on the stage of the National Theatre of Bulgaria 4 times, prizes won in festivals, and many character building plays behind my back.
+**Act I · The Stage.** Eight years as a professional theatre actor. Performing night after night taught me discipline, timing, and working well in an ensemble where everyone depends on everyone else hitting their cue. At the end of those eight years I left the stage happy to have achieved some of my biggest dreams, such as playing on the stage of the National Theatre of Bulgaria 4 times, prizes won in festivals, and many character-building plays under my belt.
 
-**Act II · The Data.** Five years in data management at Pentagon Interactive, an international e-commerce company, that demanded my skills with English, French language, and SQL, keeping product data accurate for UK clients selling across European online marketplaces. That's where I saw how much depends on clean, consistent data.
+**Act II · The Data.** Four years in data management at Pentagon Interactive, an international e-commerce company, working in English, French and SQL to keep product data accurate for UK clients selling across European online marketplaces. That's where I saw how much depends on clean, consistent data.
 
 **Act III · The Code.** Master's student in Software Engineering at Plovdiv University, building myself into a **Java backend developer**: the person who designs the systems that data lives in.
 
@@ -54,15 +54,15 @@ Theatre taught me that the work happens in rehearsal, not on opening night. Waka
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 23 December 2026
+From: 22 November 2026 - To: 22 December 2026
 
-Total Time: 19 hrs 46 mins
+Total Time: 23 hrs 4 mins
 
-Java             14 hrs 13 mins        ██████████████████░░░░░░░   71.91 %
-Markdown         2 hrs 35 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.14 %
-XML              2 hrs 24 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 %
-Text             24 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.09 %
-GitIgnore file   7 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 %
+Java             17 hrs 4 mins         ██████████████████▒░░░░░░   73.95 %
+XML              2 hrs 52 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 %
+Markdown         2 hrs 35 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.26 %
+Text             24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.79 %
+GitIgnore file   7 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 %
 IDEA_MODULE      0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
 ```
 
@@ -77,6 +77,18 @@ IDEA_MODULE      0 secs                ░░░░░░░░░░░░░�
 | [**University coursework**](https://github.com/Theguyonthestage/plovdiv-university-coursework) | Java exercises and exam tasks from my Master's programme |
 <!-- | [**Bulgarian Theatres knowledge base**](https://github.com/Theguyonthestage/REPO-NAME) | 🎭 Where my two careers met: a Prolog knowledge-based system about Bulgarian theatres | -->
 <!-- | [**Marketplace listings backend**](https://github.com/Theguyonthestage/REPO-NAME) | Java backend for product listings across EU marketplaces: JDBC → JPA → Spring Boot REST API | -->
+
+## 📚 Backstage reading
+
+Every role starts with reading the script. This is what's on my Kobo right now:
+
+**Architecture & distributed systems:** *Fundamentals of Software Architecture* · *Software Architecture: The Hard Parts* · *Designing Data-Intensive Applications* · *Monolith to Microservices* · *Microservices Up and Running* · *Foundations of Scalable Systems* · *Mastering API Architecture* · *Flow Architectures* · *Building Micro-Frontends* · *Software Architecture Metrics* · *The Software Architect Elevator* · *Distributed Systems*
+
+**How big teams build software:** *Software Engineering at Google* · *Site Reliability Engineering*
+
+**Git:** *Pro Git* · *Learning Git*
+
+**Data & machine learning:** *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* · *An Introduction to Statistical Learning*
 
 ## 🎟️ Curtain call
 
